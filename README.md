@@ -20,4 +20,4 @@ Next.js, React, TypeScript, Supabase, Python/FastAPI, n8n, AI APIs
 
 ## Contact
 
-Telegram: [@official_Emmyblinks](https://t.me/official_Emmyblinks)
+Telegram: [@Officialcasanova_fx](https://t.me/Officialcasanova_fx)
