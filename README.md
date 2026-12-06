@@ -1,12 +1,23 @@
-- 👋 Hi, I’m @Emmyblinks655
-- 👀 I’m interested in ... Web development/programming 
-- 🌱 I’m currently learning ...  Web development/programming and cyber security 
-- 💞️ I’m looking to collaborate on ... Web development/programming
-- 📫 How to reach me ...@official_Emmyblinks on telegram 
-- 😄 Pronouns: ...He/Him
-- ⚡ Fun fact: ... 
+# Emmanuel John
 
-<!---
-Emmyblinks655/Emmyblinks655 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Self-taught developer in Port Harcourt, Nigeria. I build AI tools and automations entirely from my phone.
+
+## What I'm building
+
+**Alpha Pay** — a fintech app that helps Africans receive and spend money from global work.
+
+I also run founder communities on WhatsApp and Telegram.
+
+## Featured work
+
+- **[Pro Resume Tailor](https://proresumetailor.com)** — a live product with paying users that tailors a CV to a job description using AI (Next.js, Supabase, Paystack). [Source](https://github.com/Emmyblinks655/pro-resume-tailor)
+- **[Jarvis-API](https://github.com/Emmyblinks655/Jarvis-API)** — a Python FastAPI AI assistant API
+- 20+ n8n automation workflows sold to businesses
+
+## Stack
+
+Next.js, React, TypeScript, Supabase, Python/FastAPI, n8n, AI APIs
+
+## Contact
+
+Telegram: [@official_Emmyblinks](https://t.me/official_Emmyblinks)
